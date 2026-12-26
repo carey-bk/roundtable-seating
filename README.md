@@ -2,7 +2,7 @@
 
 一个简单的圆桌座位排序网页，适合家庭聚餐、婚宴和朋友聚会。先输入人员名单，再拖动姓名调整座位，让相邻关系一目了然。
 
-**[在线体验](https://carey-bk.github.io/roundtable-seating/)**
+**[在线体验](https://weizuo.careybk.com/)**
 
 采用红金配色，适合喜庆聚餐场景。
 
